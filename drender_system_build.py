@@ -27,7 +27,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger("A0M_UNIFIED_ORCHESTRATOR")
 
-ADMIN_EMAIL = os.environ.get("A0M_ADMIN", "MATTHEWJOSHUAGALLEGOS@CLOUD")
+ADMIN_EMAIL = os.environ.get("A0M_ADMIN", "MATTHEWJOSHUAGALLEGOS30@GMAIL.COM")
 TARGET_NETWORK = os.environ.get("A0M_TARGET_NETWORK", "a0m.lteusa.network")
 
 logger.info("Initializing unified system build pipeline for %s...", TARGET_NETWORK)
